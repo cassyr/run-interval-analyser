@@ -1,5 +1,9 @@
 # Run Interval Analyser (PWA)
 
+## Description
+I run sometimes in intervals, but my watch doesn't allow for customized interval analyses, so I built this small interface where I can give the GPX, and get my pace by interval.
+For now it is a first version so still not ideal, but kind of works enough for me.
+
 ## Contents
 - `index.html`, `app.js`: app interface and GPX analysis
 - `manifest.webmanifest`: installable app metadata
